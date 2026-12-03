@@ -1,0 +1,40 @@
+
+/* V4.2: graceful lacquer, fine textile, responsive artwork */
+header:before,header:after{opacity:.16;background-size:340px}
+.paper:before,.story:before,.inner-title:before,footer:before{background-image:linear-gradient(90deg,#23170e66,transparent 45%,#23170e66),url('mountain-texture.jpg');background-size:cover,cover;background-position:center,bottom;opacity:.17;mask-image:linear-gradient(90deg,#000,transparent 48%,#000)}
+.paper .wrap,.inner-title,.story .wrap{position:relative}
+.brand{transition:filter .35s ease}.brand:hover,.brand:focus-visible{filter:drop-shadow(0 0 9px #eac16d99)}
+#pause{display:grid;place-items:center;min-width:34px;min-height:34px;color:#efcf91;font-family:Arial,sans-serif;font-size:16px;border:1px solid #9d7547;border-radius:50%;background:#24160f;line-height:1}
+#pause:hover{background:#6b2c1c;color:#fff5d5}
+.chapter-hero.cinematic{min-height:0;aspect-ratio:3/1;background:#1d100b}
+.chapter-hero.cinematic .chapter-image{inset:0}
+.chapter-hero.cinematic .chapter-image img{object-fit:contain;object-position:center;mask-image:none;-webkit-mask-image:none}
+.chapter-hero.cinematic:before,.chapter-hero.cinematic:after,.chapter-hero.cinematic .chapter-image:after{display:none}
+.chapter-hero.cinematic .chapter-text{max-width:49%;padding:0 0 0 9%;z-index:1}
+.chapter-hero.cinematic .chapter-caption{z-index:2}
+.chapter-hero.cinematic.baked .chapter-text{position:absolute;left:9%;bottom:9%;padding:0;max-width:45%}
+.chapter-hero.cinematic.baked .chapter-kicker,.chapter-hero.cinematic.baked h1,.chapter-hero.cinematic.baked .chapter-rule,.chapter-hero.cinematic.baked .chapter-text p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.chapter-hero.cinematic.baked .chapter-more{margin:0;background:#511b14ed}
+@media(max-width:1050px){
+nav.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:start}
+nav#nav>a,nav#nav>.nav-group>button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;text-align:left;white-space:normal;box-sizing:border-box;border:1px solid #c28d54aa;border-radius:4px;padding:10px 12px;background:linear-gradient(150deg,#783322,#4c1d15);color:#f9dda4}
+nav#nav>a[aria-current],nav#nav>.nav-group>button.active,nav#nav>.nav-group>button[aria-expanded=true]{background:linear-gradient(145deg,#956135,#6a2b1d);border-color:#e6b86b}
+nav#nav .subnav a{border:0;border-bottom:1px solid #a77c4655;background:none;min-height:42px}
+}
+@media(max-width:700px){
+header{gap:8px;min-height:64px;padding:7px 4%}
+.brand-wordmark{width:clamp(100px,37vw,175px)}.brand-mark{width:35px;height:35px}
+.chapter-hero.cinematic{aspect-ratio:auto;display:flex;flex-direction:column;align-items:stretch;min-height:0}
+.chapter-hero.cinematic .chapter-image{position:relative;inset:auto;height:auto;aspect-ratio:1.7;z-index:0}
+.chapter-hero.cinematic .chapter-image img{width:100%;height:100%;object-fit:cover;object-position:right center}
+.chapter-hero.cinematic .chapter-text,.chapter-hero.cinematic.baked .chapter-text{position:relative;inset:auto;max-width:none;padding:20px 6% 42px;background:linear-gradient(#2e1a10,#1b110c)}
+.chapter-hero.cinematic.baked .chapter-kicker,.chapter-hero.cinematic.baked h1,.chapter-hero.cinematic.baked .chapter-rule,.chapter-hero.cinematic.baked .chapter-text p{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}
+.chapter-hero.cinematic.baked .chapter-rule{height:15px;width:min(300px,90%)}
+.chapter-hero.cinematic.baked .chapter-more{margin-top:12px}
+.chapter-hero.cinematic .chapter-caption{bottom:6px;right:10px}
+.paper:before,.story:before,.inner-title:before,footer:before{opacity:.1}
+.quick{bottom:calc(16px + env(safe-area-inset-bottom));gap:8px}
+}
+@media(prefers-reduced-motion:reduce){.brand{transition:none}}
+
+.paper:before,.inner-title:before,.story:before,footer:before{background-image:url('v42-lotus.webp'),url('mountain-texture.jpg');background-size:clamp(160px,23vw,370px) auto,cover;background-position:left bottom,center bottom;background-repeat:no-repeat;opacity:.17;mask-image:linear-gradient(90deg,#000,transparent 45%,#000)}
